@@ -1,4 +1,4 @@
-# Proyecto de integración de APIS (Sistemas Distribuidos)
+****# Proyecto de integración de APIS (Sistemas Distribuidos)
 
 ## Introducción
 
@@ -12,19 +12,19 @@ Este diagrama de barras (Una imagen .png generada por la propia aplicación) ser
 
 Como vimos en el primer párrafo, la aplicación se encargar ́a de realizar las siguientes funciones:
 
-* Información acerca de aquellos tweets realizados segun en que idioma. (Siendo estos Ingles,Japonés,Francés,Ruso y Español)
+* Información acerca de aquellos tweets realizados segun en que idioma. (Siendo éstos Ingles,Japonés,Francés,Ruso y Español)
 
 * Información acerca de aquellos tweets sobre los que se traten temas de algún lenguaje de programación como: Ruby, Javascript y Python.
 
-La utilización es relativamente sencilla. Consistirá en escribir el siguiente comando de seguridad: python twitter_streaming.py > tweet_data.txt. Esto generará en el fichero de texto ”tweet_data.txt" un JSON con la información solicitada.
+La utilización es relativamente sencilla. Consistirá en escribir el siguiente comando de seguridad: **python twitter_streaming.py > tweet_data.txt**. Esto generará en el fichero de texto "**tweet_data.txt**" un JSON con la información solicitada.
 
 Esta información será leída posteriormente del fichero de texto mediante otro código en Python del siguiente modo:
 
-python analyzetweets.py
+**python analyzetweets.py**
 
 Dicho código se encargará de trabajar con el fichero mencionado, y haciendo uso de módulos de Python como pandas y matplot, generará unas gráficas en formato .png sobre la información obtenida.
 
-Finalmente el fichero de código en Python, driveuploader.py, se encargará de hacer la subida de dichas imagenes generadas a Google Drive, haciendo uso de dicha API de Drive, pasando por el tema de la autenticación hasta acabar realizando la subida.
+Finalmente el fichero de código en Python, **drive_uploader.py**, se encargará de hacer la subida de dichas imagenes generadas a Google Drive, haciendo uso de dicha API de Drive, pasando por el tema de la autenticación hasta acabar realizando la subida.
 
 
 ## Demostración de funcionamiento
