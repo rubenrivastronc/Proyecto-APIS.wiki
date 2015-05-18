@@ -1,4 +1,4 @@
-****# Proyecto de integración de APIS (Sistemas Distribuidos)
+# Proyecto de integración de APIS (Sistemas Distribuidos)
 
 ## Introducción
 
@@ -35,4 +35,12 @@ Una vez ejecutada la aplicación, nos dará como resultado estas dos imágenes:
 ![Número de tweets / Lenguaje de programación](https://www.imageupload.co.uk/images/2015/05/18/lkokl.png)
 
 ![Número de tweets / Idioma](https://www.imageupload.co.uk/images/2015/05/18/3828a0c4-f991-11e4-8f0a-ffd6955e9698.png)
+
+
+## Enlaces a las imágenes subidas
+
+Los enlaces a las imágenes subidas en nuestra cuenta de Google Drive son las siguientes:
+
+* https://drive.google.com/open?id=0B_WJV0AQDmwlaS1JaEoxYVFoV0E&authuser=0
+* https://drive.google.com/open?id=0B_WJV0AQDmwlQ2gyUnQwcEpFd2s&authuser=0
 
